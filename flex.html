@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flext</title>
+    <style>
+        .conteiner{
+            display: flex;
+        }
+        
+        .conteiner div{
+            border: 1px solid black;
+            height: 100px;
+            width: 50px;
+            font-size: 2em;
+        }
+        .box-conteiner{
+            display: flex;
+            gap: 5px;
+        }
+        .box{
+            font-size: 3em;
+            height: 150px;
+            width: 75px;
+            border: 1px solid rgb(38, 13, 182);
+        }
+        .card{
+            font-size: 3em;
+            height: 100px;
+            width: 50px;
+            border: 1px solid green;
+        }
+        .card-conteiner{
+            display: flex;
+            gap: 3px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    </style>
+    <link rel="stylesheet" href="styles/nav.css">
+</head>
+ <header>
+        <nav>
+            <ul>
+                <li><a href="blogs.html">Blogs</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="audio.html">Audio</a></li>
+                <li><a href="flex.html">flex</a></li>
+                <li><a href="center.html">center</a></li>
+                <li><a href="auto.html">Auto</a></li>
+                
+            </ul>
+        </nav>
+   </header>
+<body>
+    <div class="conteiner">
+        <div class="conteiner">1</div>
+        <div class="conteiner">2</div>
+        <div class="conteiner">3</div>
+        <div class="conteiner">4</div>
+        <div class="conteiner">5</div>
+        <div class="conteiner">6</div>
+    </div>
+    <div class="box-conteiner">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+        <div class="box">6</div>
+    </div>
+    <div class="card-conteiner">
+        <div class="card">1</div>
+        <div class="card">2</div>
+        <div class="card">3</div>
+        <div class="card">4</div>
+        <div class="card">5</div>
+        <div class="card">6</div>
+    </div>
+</body>
+</html>

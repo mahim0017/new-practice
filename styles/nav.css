@@ -1,0 +1,15 @@
+nav ul{
+    display: flex;
+}
+nav li{
+    margin: 10px;
+    list-style: none;
+   
+}
+nav li a{
+    text-decoration: none;
+
+}
+nav li:hover{
+    background-color: lightgray;
+}
